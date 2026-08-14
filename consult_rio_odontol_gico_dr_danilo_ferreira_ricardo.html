@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultório Odontológico Dr. Danilo Ferreira Ricardo | São José dos Campos</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        creme: '#F5F1E8',
+                        salvia: '#879B8A',
+                        verdeProfundo: '#34463B',
+                        bege: '#D8CDBB',
+                        textoBase: '#29312C'
+                    },
+                    fontFamily: {
+                        serif: ['"DM Serif Display"', 'serif'],
+                        sans: ['"Manrope"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            background-color: #F5F1E8;
+            color: #29312C;
+            font-family: 'Manrope', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'DM Serif Display', serif;
+        }
+        /* Custom scrollbar & selection */
+        ::selection {
+            background-color: #879B8A;
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body class="bg-creme text-textoBase antialiased selection:bg-salvia selection:text-white">
+
+    <!-- Header Sticky Minimalista -->
+    <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-creme/90 backdrop-blur-md border-b border-bege/40">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo Textual -->
+            <a href="#" class="group flex flex-col">
+                <span class="font-serif text-lg tracking-wide text-verdeProfundo leading-none">DR. DANILO</span>
+                <span class="text-xs uppercase tracking-widest text-salvia font-medium mt-1">Ferreira Ricardo</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-textoBase">
+                <a href="#inicio" class="hover:text-verdeProfundo transition-colors">Início</a>
+                <a href="#sobre" class="hover:text-verdeProfundo transition-colors">O Dr.</a>
+                <a href="#tratamentos" class="hover:text-verdeProfundo transition-colors">Tratamentos</a>
+                <a href="#consultorio" class="hover:text-verdeProfundo transition-colors">Consultório</a>
+                <a href="#depoimentos" class="hover:text-verdeProfundo transition-colors">Depoimentos</a>
+                <a href="#contato" class="hover:text-verdeProfundo transition-colors">Contato</a>
+            </nav>
+
+            <!-- CTA Header -->
+            <div class="hidden md:flex items-center">
+                <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20do%20Dr.%20Danilo." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="bg-verdeProfundo text-creme px-5 py-2.5 rounded-sm text-sm font-medium flex items-center space-x-2 hover:bg-verdeProfundo/90 transition-all duration-200 shadow-sm">
+                    <span>WhatsApp</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Botão Mobile Hamburguer -->
+            <button id="mobile-menu-btn" class="md:hidden text-verdeProfundo focus:outline-none p-2" aria-label="Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-creme border-b border-bege shadow-lg px-6 py-6 space-y-4">
+            <a href="#inicio" class="block text-lg font-medium text-textoBase mobile-link">Início</a>
+            <a href="#sobre" class="block text-lg font-medium text-textoBase mobile-link">O Dr.</a>
+            <a href="#tratamentos" class="block text-lg font-medium text-textoBase mobile-link">Tratamentos</a>
+            <a href="#consultorio" class="block text-lg font-medium text-textoBase mobile-link">Consultório</a>
+            <a href="#depoimentos" class="block text-lg font-medium text-textoBase mobile-link">Depoimentos</a>
+            <a href="#contato" class="block text-lg font-medium text-textoBase mobile-link">Contato</a>
+            <div class="pt-4 border-t border-bege">
+                <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20do%20Dr.%20Danilo." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full bg-verdeProfundo text-creme py-3 rounded-sm font-medium flex items-center justify-center space-x-2">
+                    <span>Falar pelo WhatsApp</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <!-- Hero Section -->
+        <section class="pt-32 pb-16 md:pt-40 md:pb-24 min-h-[85vh] flex items-center">
+            <div class="max-w-7xl mx-auto px-6 w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                    
+                    <!-- Lado Esquerdo -->
+                    <div class="lg:col-span-7 space-y-8">
+                        <div class="inline-flex items-center space-x-2 bg-salvia/10 text-verdeProfundo px-3 py-1 rounded-sm text-xs font-semibold tracking-wider uppercase">
+                            <span>São José dos Campos — SP</span>
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-verdeProfundo leading-[1.15]">
+                            Odontologia com cuidado, clareza e proximidade.
+                        </h1>
+
+                        <p class="text-lg md:text-xl text-textoBase/80 font-light max-w-2xl leading-relaxed">
+                            Atendimento odontológico em São José dos Campos, com avaliação individual e tratamentos planejados de acordo com as necessidades de cada paciente.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4 pt-2">
+                            <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20do%20Dr.%20Danilo." 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="bg-verdeProfundo text-creme px-7 py-4 rounded-sm font-medium flex items-center justify-center space-x-3 hover:bg-verdeProfundo/90 transition-all duration-200 shadow-sm text-center">
+                                <span>Falar com o Dr. Danilo pelo WhatsApp</span>
+                                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                            </a>
+
+                            <a href="#sobre" 
+                               class="border border-bege text-verdeProfundo px-6 py-4 rounded-sm font-medium text-center hover:bg-bege/20 transition-all duration-200">
+                                Conhecer o consultório
+                            </a>
+                        </div>
+
+                        <div class="pt-4 flex items-center space-x-3 text-sm text-textoBase/70 border-t border-bege/60">
+                            <div class="flex items-center text-amber-600 font-semibold">
+                                <span class="text-base mr-1">★</span> 4,9
+                            </div>
+                            <span>•</span>
+                            <span>74 avaliações verificadas no Google</span>
+                        </div>
+                    </div>
+
+                    <!-- Lado Direito - Fotografia Editorial / Placeholder Realista -->
+                    <div class="lg:col-span-5 relative">
+                        <div class="relative w-full aspect-[4/5] bg-bege/40 rounded-sm overflow-hidden shadow-xl border border-bege">
+                            <!-- Imagem Editorial Real ou Placeholder Elegante -->
+                            <img src="https://placehold.co/800x1000/34463B/F5F1E8?text=Dr.+Danilo+Ferreira+Ricardo" 
+                                 alt="Dr. Danilo Ferreira Ricardo no Consultório Odontológico" 
+                                 class="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-700"
+                                 onerror="this.src='https://placehold.co/800x1000/34463B/F5F1E8?text=Dr.+Danilo+Ferreira+Ricardo'">
+                            <div class="absolute inset-0 bg-gradient-to-t from-verdeProfundo/40 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-6 left-6 right-6 text-creme">
+                                <p class="font-serif text-xl">Dr. Danilo Ferreira Ricardo</p>
+                                <p class="text-xs tracking-wider uppercase opacity-90">Cirurgião-Dentista • CRO SP</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Barra de Confiança -->
+        <section class="bg-white border-y border-bege/60 py-12">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center md:text-left">
+                    <div class="space-y-1">
+                        <div class="font-serif text-3xl md:text-4xl text-verdeProfundo">4,9 ★</div>
+                        <p class="text-sm text-textoBase/70 font-medium">Avaliação no Google</p>
+                    </div>
+                    <div class="space-y-1">
+                        <div class="font-serif text-3xl md:text-4xl text-verdeProfundo">74</div>
+                        <p class="text-sm text-textoBase/70 font-medium">Avaliações reais</p>
+                    </div>
+                    <div class="space-y-1">
+                        <div class="font-serif text-3xl md:text-4xl text-verdeProfundo">Individual</div>
+                        <p class="text-sm text-textoBase/70 font-medium">Cuidado em cada etapa</p>
+                    </div>
+                    <div class="space-y-1">
+                        <div class="font-serif text-3xl md:text-4xl text-verdeProfundo">S. J. Campos</div>
+                        <p class="text-sm text-textoBase/70 font-medium">Novo Horizonte</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre o Dr. -->
+        <section id="sobre" class="py-24 md:py-32 bg-creme">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                    
+                    <!-- Imagem Assimétrica -->
+                    <div class="lg:col-span-5">
+                        <div class="relative aspect-[3/4] bg-bege/50 rounded-sm overflow-hidden shadow-lg border border-bege">
+                            <img src="https://placehold.co/700x900/D8CDBB/34463B?text=Consultório+Odontológico" 
+                                 alt="Consultório Dr. Danilo" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Texto Editorial -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Sobre o Profissional</span>
+                        
+                        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-verdeProfundo leading-tight">
+                            Mais do que um atendimento. Uma relação de confiança.
+                        </h2>
+
+                        <div class="space-y-4 text-textoBase/80 font-light text-lg leading-relaxed">
+                            <p>
+                                “O Dr. Danilo Ferreira Ricardo acredita que um bom atendimento odontológico começa pela escuta.
+                            </p>
+                            <p>
+                                Cada paciente possui uma história, uma rotina e necessidades diferentes. Por isso, o tratamento começa com uma avaliação cuidadosa e uma conversa clara sobre as possibilidades.
+                            </p>
+                            <p>
+                                O objetivo é que você entenda cada etapa e se sinta seguro para tomar suas decisões.”
+                            </p>
+                        </div>
+
+                        <div class="pt-4">
+                            <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento%20do%20Dr.%20Danilo." 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center space-x-2 text-verdeProfundo font-medium hover:text-salvia transition-colors group">
+                                <span class="border-b border-verdeProfundo pb-0.5 group-hover:border-salvia">Conheça o Dr. Danilo</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Tratamentos -->
+        <section id="tratamentos" class="py-24 md:py-32 bg-white border-t border-bege/40">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-3xl mb-16">
+                    <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Especialidades</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-verdeProfundo mt-2">
+                        Tratamentos pensados para diferentes necessidades.
+                    </h2>
+                </div>
+
+                <!-- Lista Vertical Editorial -->
+                <div class="divide-y divide-bege/60 border-t border-b border-bege/60">
+                    
+                    <!-- Item 01 -->
+                    <div class="treatment-item group py-8 px-4 hover:bg-creme/50 transition-all duration-300 cursor-pointer" onclick="window.open('https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20Próteses.', '_blank')">
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                            <div class="md:col-span-2 font-serif text-2xl text-salvia">01</div>
+                            <div class="md:col-span-4 font-serif text-2xl text-verdeProfundo group-hover:translate-x-2 transition-transform duration-300">
+                                Próteses
+                            </div>
+                            <div class="md:col-span-5 text-textoBase/70 font-light">
+                                “Recuperação da função e estética do sorriso.”
+                            </div>
+                            <div class="md:col-span-1 flex justify-end text-verdeProfundo">
+                                <i data-lucide="arrow-right" class="w-5 h-5 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 02 -->
+                    <div class="treatment-item group py-8 px-4 hover:bg-creme/50 transition-all duration-300 cursor-pointer" onclick="window.open('https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20Endodontia.', '_blank')">
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                            <div class="md:col-span-2 font-serif text-2xl text-salvia">02</div>
+                            <div class="md:col-span-4 font-serif text-2xl text-verdeProfundo group-hover:translate-x-2 transition-transform duration-300">
+                                Endodontia
+                            </div>
+                            <div class="md:col-span-5 text-textoBase/70 font-light">
+                                “Cuidados e tratamentos relacionados à parte interna dos dentes.”
+                            </div>
+                            <div class="md:col-span-1 flex justify-end text-verdeProfundo">
+                                <i data-lucide="arrow-right" class="w-5 h-5 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 03 -->
+                    <div class="treatment-item group py-8 px-4 hover:bg-creme/50 transition-all duration-300 cursor-pointer" onclick="window.open('https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20Implantes%20e%20agendar%20uma%20avaliação.', '_blank')">
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                            <div class="md:col-span-2 font-serif text-2xl text-salvia">03</div>
+                            <div class="md:col-span-4 font-serif text-2xl text-verdeProfundo group-hover:translate-x-2 transition-transform duration-300">
+                                Implantes
+                            </div>
+                            <div class="md:col-span-5 text-textoBase/70 font-light">
+                                “Alternativas para reposição de dentes perdidos, após avaliação profissional.”
+                            </div>
+                            <div class="md:col-span-1 flex justify-end text-verdeProfundo">
+                                <i data-lucide="arrow-right" class="w-5 h-5 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 04 -->
+                    <div class="treatment-item group py-8 px-4 hover:bg-creme/50 transition-all duration-300 cursor-pointer" onclick="window.open('https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20Ortodontia.', '_blank')">
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                            <div class="md:col-span-2 font-serif text-2xl text-salvia">04</div>
+                            <div class="md:col-span-4 font-serif text-2xl text-verdeProfundo group-hover:translate-x-2 transition-transform duration-300">
+                                Ortodontia
+                            </div>
+                            <div class="md:col-span-5 text-textoBase/70 font-light">
+                                “Tratamentos para alinhamento dos dentes e melhora da função.”
+                            </div>
+                            <div class="md:col-span-1 flex justify-end text-verdeProfundo">
+                                <i data-lucide="arrow-right" class="w-5 h-5 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-12 text-center">
+                    <p class="text-sm text-textoBase/60 mb-4">Tem dúvidas sobre qual tratamento é indicado para você?</p>
+                    <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20tratamentos%20odontológicos." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center space-x-2 bg-verdeProfundo text-creme px-6 py-3 rounded-sm text-sm font-medium hover:bg-verdeProfundo/90 transition-all">
+                        <span>Falar sobre seu caso pelo WhatsApp</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Identificação (Fundo Verde Profundo) -->
+        <section class="py-24 md:py-32 bg-verdeProfundo text-creme">
+            <div class="max-w-5xl mx-auto px-6 text-center space-y-8">
+                <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Primeiro Passo</span>
+                
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight">
+                    Talvez você esteja adiando sua consulta.
+                </h2>
+
+                <div class="max-w-2xl mx-auto text-creme/80 font-light text-lg leading-relaxed space-y-4">
+                    <p>
+                        “Dor, desconforto, perda de um dente, vontade de melhorar o sorriso ou simplesmente aquela avaliação que ficou para depois.
+                    </p>
+                    <p>
+                        Você não precisa chegar sabendo exatamente qual tratamento precisa.
+                    </p>
+                    <p class="text-creme font-medium">
+                        A avaliação é o primeiro passo.”
+                    </p>
+                </div>
+
+                <div class="pt-4">
+                    <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação%20com%20o%20Dr.%20Danilo." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="bg-creme text-verdeProfundo px-8 py-4 rounded-sm font-medium inline-flex items-center space-x-3 hover:bg-bege transition-all shadow-md">
+                        <span>Conversar com a equipe</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Funciona -->
+        <section class="py-24 md:py-32 bg-creme">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-3xl mb-16">
+                    <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Jornada do Paciente</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-verdeProfundo mt-2">
+                        Do primeiro contato ao tratamento.
+                    </h2>
+                </div>
+
+                <!-- Grid Desktop / Timeline Mobile -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                    
+                    <!-- Passo 01 -->
+                    <div class="space-y-4 relative">
+                        <div class="font-serif text-4xl text-salvia">01</div>
+                        <h3 class="font-serif text-xl text-verdeProfundo">Converse conosco</h3>
+                        <p class="text-textoBase/70 font-light text-sm leading-relaxed">
+                            “Entre em contato pelo WhatsApp e conte o que você procura.”
+                        </p>
+                    </div>
+
+                    <!-- Passo 02 -->
+                    <div class="space-y-4 relative">
+                        <div class="font-serif text-4xl text-salvia">02</div>
+                        <h3 class="font-serif text-xl text-verdeProfundo">Faça sua avaliação</h3>
+                        <p class="text-textoBase/70 font-light text-sm leading-relaxed">
+                            “O Dr. Danilo avalia suas necessidades individualmente.”
+                        </p>
+                    </div>
+
+                    <!-- Passo 03 -->
+                    <div class="space-y-4 relative">
+                        <div class="font-serif text-4xl text-salvia">03</div>
+                        <h3 class="font-serif text-xl text-verdeProfundo">Entenda as possibilidades</h3>
+                        <p class="text-textoBase/70 font-light text-sm leading-relaxed">
+                            “Você recebe orientações claras sobre as opções de tratamento.”
+                        </p>
+                    </div>
+
+                    <!-- Passo 04 -->
+                    <div class="space-y-4 relative">
+                        <div class="font-serif text-4xl text-salvia">04</div>
+                        <h3 class="font-serif text-xl text-verdeProfundo">Planeje seu tratamento</h3>
+                        <p class="text-textoBase/70 font-light text-sm leading-relaxed">
+                            “Caso seja indicado, o tratamento é planejado de acordo com seu caso.”
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos (Prova Social) -->
+        <section id="depoimentos" class="py-24 md:py-32 bg-white border-t border-bege/40">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                    <div>
+                        <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Prova Social</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-verdeProfundo mt-2">
+                            Quem passa por aqui, conta.
+                        </h2>
+                    </div>
+                    <div class="mt-6 md:mt-0 flex items-center space-x-2 text-sm text-textoBase/70 bg-creme px-4 py-2 rounded-sm border border-bege">
+                        <span class="text-amber-600 font-bold">4,9 ★</span>
+                        <span>com base em 74 avaliações no Google</span>
+                    </div>
+                </div>
+
+                <!-- Cards de Depoimentos Reais -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <div class="bg-creme/60 p-8 rounded-sm border border-bege/80 flex flex-col justify-between space-y-6">
+                        <p class="font-light text-textoBase/90 italic leading-relaxed text-lg">
+                            “Meninas da recepção muito simpáticas também, atendimento humanizado!”
+                        </p>
+                        <div class="flex items-center justify-between border-t border-bege pt-4 text-xs text-textoBase/60">
+                            <span class="font-medium text-verdeProfundo">Paciente verificado do Google</span>
+                            <span>★★★★★</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-creme/60 p-8 rounded-sm border border-bege/80 flex flex-col justify-between space-y-6">
+                        <p class="font-light text-textoBase/90 italic leading-relaxed text-lg">
+                            “Lucas realizou minha cirurgia dos sisos com muito profissionalismo, e o Dr. Danilo e toda a equipe prestam um serviço de excelência.”
+                        </p>
+                        <div class="flex items-center justify-between border-t border-bege pt-4 text-xs text-textoBase/60">
+                            <span class="font-medium text-verdeProfundo">Paciente verificado do Google</span>
+                            <span>★★★★★</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="https://www.google.com/search?q=Consultório+Odontológico+Dr.+Danilo+Ferreira+Ricardo+Sāo+José+dos+Campos" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center space-x-2 text-verdeProfundo font-medium hover:text-salvia transition-colors">
+                        <span>Ver avaliações no Google</span>
+                        <i data-lucide="external-link" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- O Consultório -->
+        <section id="consultorio" class="py-24 md:py-32 bg-creme">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-3xl mb-16">
+                    <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Estrutura</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-verdeProfundo mt-2">
+                        Um espaço para você se sentir à vontade.
+                    </h2>
+                    <p class="text-textoBase/80 font-light text-lg mt-4">
+                        “Um ambiente preparado para receber você com conforto, cuidado e atenção em cada etapa do atendimento.”
+                    </p>
+                </div>
+
+                <!-- Grid Assimétrico do Consultório -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="md:col-span-2 aspect-[16/10] bg-bege/50 rounded-sm overflow-hidden border border-bege shadow-sm">
+                        <img src="https://placehold.co/1200x750/34463B/F5F1E8?text=Recepção+e+Ambiente" 
+                             alt="Recepção do consultório" 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-[4/3] md:aspect-auto md:h-full bg-bege/50 rounded-sm overflow-hidden border border-bege shadow-sm">
+                        <img src="https://placehold.co/600x800/879B8A/F5F1E8?text=Sala+de+Atendimento" 
+                             alt="Sala de atendimento" 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-[4/3] bg-bege/50 rounded-sm overflow-hidden border border-bege shadow-sm">
+                        <img src="https://placehold.co/600x450/D8CDBB/34463B?text=Detalhes+do+Consultório" 
+                             alt="Detalhes do consultório" 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="md:col-span-2 aspect-[16/10] bg-bege/50 rounded-sm overflow-hidden border border-bege shadow-sm">
+                        <img src="https://placehold.co/1200x750/29312C/F5F1E8?text=Equipamentos+e+Cuidado" 
+                             alt="Equipamentos do consultório" 
+                             class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="py-24 md:py-32 bg-white border-t border-bege/40">
+            <div class="max-w-4xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Esclarecimentos</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-verdeProfundo mt-2">
+                        Ainda ficou com alguma dúvida?
+                    </h2>
+                </div>
+
+                <!-- Accordion -->
+                <div class="space-y-4">
+                    
+                    <div class="border border-bege rounded-sm overflow-hidden bg-creme/30">
+                        <button class="faq-toggle w-full px-6 py-5 text-left font-serif text-xl text-verdeProfundo flex justify-between items-center focus:outline-none">
+                            <span>Preciso saber qual tratamento preciso antes da consulta?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-textoBase/80 font-light leading-relaxed">
+                            “Não. A avaliação serve justamente para entender suas necessidades e orientar sobre as possibilidades.”
+                        </div>
+                    </div>
+
+                    <div class="border border-bege rounded-sm overflow-hidden bg-creme/30">
+                        <button class="faq-toggle w-full px-6 py-5 text-left font-serif text-xl text-verdeProfundo flex justify-between items-center focus:outline-none">
+                            <span>Como faço para agendar?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-textoBase/80 font-light leading-relaxed">
+                            “Você pode entrar em contato pelo WhatsApp e consultar os horários disponíveis.”
+                        </div>
+                    </div>
+
+                    <div class="border border-bege rounded-sm overflow-hidden bg-creme/30">
+                        <button class="faq-toggle w-full px-6 py-5 text-left font-serif text-xl text-verdeProfundo flex justify-between items-center focus:outline-none">
+                            <span>Onde fica o consultório?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-textoBase/80 font-light leading-relaxed">
+                            “O consultório está localizado na R. dos Ferreiros, 471 — Novo Horizonte, São José dos Campos — SP.”
+                        </div>
+                    </div>
+
+                    <div class="border border-bege rounded-sm overflow-hidden bg-creme/30">
+                        <button class="faq-toggle w-full px-6 py-5 text-left font-serif text-xl text-verdeProfundo flex justify-between items-center focus:outline-none">
+                            <span>Posso tirar dúvidas pelo WhatsApp?</span>
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-content hidden px-6 pb-5 text-textoBase/80 font-light leading-relaxed">
+                            “Sim. Nossa equipe pode orientar você sobre o atendimento e o agendamento.”
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Localização -->
+        <section id="contato" class="py-24 md:py-32 bg-creme border-t border-bege/40">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Esquerda: Endereço -->
+                    <div class="lg:col-span-5 space-y-8">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Localização</span>
+                            <h2 class="font-serif text-3xl sm:text-4xl text-verdeProfundo mt-2">
+                                Estamos em São José dos Campos.
+                            </h2>
+                        </div>
+
+                        <div class="space-y-4 text-textoBase/80 font-light text-base leading-relaxed">
+                            <div>
+                                <p class="font-medium text-verdeProfundo">Endereço:</p>
+                                <p>R. dos Ferreiros, 471</p>
+                                <p>Novo Horizonte</p>
+                                <p>São José dos Campos — SP</p>
+                                <p>CEP: 12225-600</p>
+                            </div>
+
+                            <div>
+                                <p class="font-medium text-verdeProfundo">Telefone / WhatsApp:</p>
+                                <p>(12) 98206-9721</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <a href="https://maps.google.com/?q=R.+dos+Ferreiros,+471+-+Novo+Horizonte,+São+José+dos+Campos+-+SP,+12225-600" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center space-x-2 bg-verdeProfundo text-creme px-6 py-3 rounded-sm text-sm font-medium hover:bg-verdeProfundo/90 transition-all">
+                                <span>Como chegar (Google Maps)</span>
+                                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Direita: Mapa Placeholder Realista / Iframe -->
+                    <div class="lg:col-span-7">
+                        <div class="w-full aspect-[16/10] bg-bege/60 rounded-sm overflow-hidden border border-bege shadow-md relative">
+                            <!-- Google Maps Embed com endereço exato de SJC -->
+                            <iframe 
+                                title="Mapa Localização Consultório Dr. Danilo Ferreira Ricardo"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.158784132044!2d-45.827299!3d-23.189123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cc8131378f0d37%3A0x6b876e48113bfbe!2sR.%20dos%20Ferreiros%2C%20471%20-%20Novo%20Horizonte%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP%2C%2012225-600!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                class="w-full h-full grayscale contrast-125 opacity-90">
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="py-24 md:py-32 bg-verdeProfundo text-creme text-center">
+            <div class="max-w-4xl mx-auto px-6 space-y-8">
+                <span class="text-xs uppercase tracking-widest text-salvia font-semibold">Atendimento Humanizado</span>
+                
+                <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl leading-tight">
+                    Seu sorriso começa com uma conversa.
+                </h2>
+
+                <p class="max-w-2xl mx-auto text-creme/80 font-light text-lg leading-relaxed">
+                    “Tire suas dúvidas, conheça as possibilidades e dê o primeiro passo para cuidar da sua saúde bucal.”
+                </p>
+
+                <div class="pt-4 flex flex-col items-center space-y-3">
+                    <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação%20com%20o%20Dr.%20Danilo." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="bg-creme text-verdeProfundo px-9 py-5 rounded-sm font-medium inline-flex items-center space-x-3 hover:bg-bege transition-all shadow-lg text-lg">
+                        <i data-lucide="message-circle" class="w-6 h-6 text-emerald-600"></i>
+                        <span>Falar com o Dr. Danilo pelo WhatsApp</span>
+                    </a>
+                    <span class="text-xs text-creme/60 tracking-wider uppercase pt-2">Atendimento mediante agendamento.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Minimalista -->
+    <footer class="bg-verdeProfundo text-creme border-t border-creme/10 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                
+                <div class="space-y-4">
+                    <a href="#" class="flex flex-col">
+                        <span class="font-serif text-lg tracking-wide text-creme leading-none">DR. DANILO</span>
+                        <span class="text-xs uppercase tracking-widest text-salvia font-medium mt-1">Ferreira Ricardo</span>
+                    </a>
+                    <p class="text-xs text-creme/70 font-light">
+                        Consultório Odontológico
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <p class="font-serif text-base text-creme">Navegação</p>
+                    <ul class="space-y-2 text-sm text-creme/70 font-light">
+                        <li><a href="#inicio" class="hover:text-creme transition-colors">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-creme transition-colors">O Dr.</a></li>
+                        <li><a href="#tratamentos" class="hover:text-creme transition-colors">Tratamentos</a></li>
+                        <li><a href="#depoimentos" class="hover:text-creme transition-colors">Depoimentos</a></li>
+                        <li><a href="#contato" class="hover:text-creme transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-3">
+                    <p class="font-serif text-base text-creme">Localização & Contato</p>
+                    <p class="text-sm text-creme/70 font-light leading-relaxed">
+                        R. dos Ferreiros, 471 — Novo Horizonte<br>
+                        São José dos Campos — SP, 12225-600<br>
+                        (12) 98206-9721
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <p class="font-serif text-base text-creme">Redes & Registro</p>
+                    <div class="flex space-x-4 pt-1">
+                        <a href="https://www.instagram.com/drdaniloferreiraricardo/" target="_blank" rel="noopener noreferrer" class="text-creme/80 hover:text-creme text-sm font-medium border-b border-creme/40 pb-0.5">
+                            Instagram
+                        </a>
+                        <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener noreferrer" class="text-creme/80 hover:text-creme text-sm font-medium border-b border-creme/40 pb-0.5">
+                            WhatsApp
+                        </a>
+                    </div>
+                    <p class="text-xs text-creme/50 pt-4">
+                        CRO: [Conselho Regional de Odontologia — SP]
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="border-t border-creme/10 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-creme/50">
+                <p>© 2026 Dr. Danilo Ferreira Ricardo. Todos os direitos reservados.</p>
+                <p class="mt-4 md:mt-0">Desenvolvimento institucional com foco em humanização e clareza.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Barra Fixa Inferior para Mobile -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-verdeProfundo/95 backdrop-blur-md border-t border-creme/20 p-3 shadow-2xl">
+        <a href="https://wa.me/5512982069721?text=Olá,%20gostaria%20de%20falar%20com%20o%20Dr.%20Danilo%20pelo%20WhatsApp." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="w-full bg-emerald-600 text-white py-3 px-4 rounded-sm font-medium flex items-center justify-center space-x-2 shadow-sm text-sm">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <span>Falar com o Dr. Danilo pelo WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- JavaScript Interatividade e Ícones -->
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Menu Mobile Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // FAQ Accordion Toggle
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const content = toggle.nextElementSibling;
+                const icon = toggle.querySelector('i');
+                
+                // Toggle current
+                content.classList.toggle('hidden');
+                icon.style.transform = content.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+            });
+        });
+
+        // Header Sticky Effect on Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('site-header');
+            if (window.scrollY > 40) {
+                header.classList.add('shadow-md', 'bg-creme/95');
+            } else {
+                header.classList.remove('shadow-md', 'bg-creme/95');
+            }
+        });
+    </script>
+</body>
+</html>
